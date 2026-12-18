@@ -1,0 +1,16 @@
+.env
+backend/.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+frontend/node_modules/
+frontend/dist/
+.vscode/
+.DS_Store
+evaluation-results.json
